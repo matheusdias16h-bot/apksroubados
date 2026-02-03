@@ -1,0 +1,106 @@
+{
+  "app": {
+    "name": "APK Store",
+    "androidOnly": true,
+    "pwa": true,
+    "version": "1.0.0",
+    "themeColor": "#1aa260"
+  },
+
+  "theme": {
+    "style": "google-play",
+    "colors": {
+      "primary": "#1aa260",
+      "background": "#f1f3f4",
+      "card": "#ffffff",
+      "text": "#202124",
+      "muted": "#5f6368"
+    },
+    "radius": {
+      "card": 18,
+      "button": 999
+    }
+  },
+
+  "categories": [
+    {
+      "id": "jogos",
+      "name": "Jogos"
+    },
+    {
+      "id": "ferramentas",
+      "name": "Ferramentas"
+    },
+    {
+      "id": "produtividade",
+      "name": "Produtividade"
+    }
+  ],
+
+  "apps": [
+    {
+      "id": "app-001",
+      "name": "Meu App",
+      "description": "Aplicativo rápido e leve para Android.",
+      "category": "ferramentas",
+      "icon": "https://cdn.exemplo.com/icons/meuapp.png",
+      "apk": "https://cdn.exemplo.com/apks/meuapp.apk",
+      "version": "1.2.0",
+      "changelog": [
+        "Correção de bugs",
+        "Melhoria de desempenho",
+        "Novo layout"
+      ],
+      "downloads": 1523,
+      "rating": {
+        "average": 4.6,
+        "total": 87
+      },
+      "createdAt": "2026-01-20T10:30:00Z"
+    }
+  ],
+
+  "reviews": [
+    {
+      "id": "rev-001",
+      "appId": "app-001",
+      "stars": 5,
+      "comment": "Excelente aplicativo!",
+      "createdAt": "2026-01-22T14:10:00Z"
+    },
+    {
+      "id": "rev-002",
+      "appId": "app-001",
+      "stars": 4,
+      "comment": "Muito bom, poderia melhorar.",
+      "createdAt": "2026-01-23T09:42:00Z"
+    }
+  ],
+
+  "admin": {
+    "enabled": true,
+    "auth": {
+      "provider": "supabase",
+      "roles": ["admin"]
+    },
+    "permissions": {
+      "uploadApk": true,
+      "uploadIcon": true,
+      "editApp": true,
+      "deleteApp": true
+    }
+  },
+
+  "features": {
+    "search": true,
+    "filterByCategory": true,
+    "ratings": true,
+    "downloadCounter": true
+  },
+
+  "legal": {
+    "termsRequired": true,
+    "dmca": true,
+    "disclaimer": "Os aplicativos são distribuídos como estão. Não somos afiliados ao Google Play."
+  }
+}
